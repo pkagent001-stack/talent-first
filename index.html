@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Talent First connects enterprises with pre-qualified, C-suite-caliber independent operators on their timeline, terms, and budget. Executive talent on demand without the fixed overhead.">
+    <title>Talent First — On-Demand Executive Caliber. Without the Fixed Overhead.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+            --navy: #0A1628;
+            --navy-light: #1E3A5F;
+            --navy-mid: #142440;
+            --gold: #C9A227;
+            --gold-light: #D4B547;
+            --gold-pale: #F5ECD7;
+            --white: #FFFFFF;
+            --gray-100: #F7F8FA;
+            --gray-200: #E8ECF0;
+            --gray-300: #C5CBD3;
+            --gray-500: #7A8494;
+            --gray-700: #4A5164;
+            --text-dark: #0A1628;
+            --text-body: #3D4556;
+            --text-muted: #6B7280;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--white);
+            color: var(--text-body);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* === HEADER === */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: var(--navy);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+            padding: 0 24px;
+        }
+
+        .header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 72px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo-mark {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-mark svg { width: 20px; height: 20px; }
+
+        .logo-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: -0.02em;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--gray-300);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .nav-link:hover { color: var(--white); }
+
+        .header-ctas {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.08);
+            border-color: rgba(255,255,255,0.3);
+        }
+
+        .btn-filled {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-filled:hover {
+            background: var(--gold-light);
+        }
+
+        .mobile-menu-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+
+        /* === HERO === */
+        .hero {
+            background: linear-gradient(180deg, var(--navy) 0%, var(--navy-mid) 100%);
+            padding: 100px 24px 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: radial-gradient(ellipse at 50% 0%, rgba(201,162,39,0.08) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .hero-inner { max-width: 880px; margin: 0 auto; position: relative; }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 56px);
+            font-weight: 800;
+            color: var(--white);
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 24px;
+        }
+
+        .hero h1 .gold { color: var(--gold); }
+
+        .hero-sub {
+            font-size: 18px;
+            color: var(--gray-300);
+            max-width: 640px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+        }
+
+        .hero-ctas .btn { padding: 14px 28px; font-size: 16px; }
+
+        .hero-note {
+            font-size: 13px;
+            color: var(--gray-500);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .hero-note span { display: flex; align-items: center; gap: 6px; }
+
+        .hero-note .dot {
+            width: 4px; height: 4px;
+            background: var(--gold);
+            border-radius: 50%;
+        }
+
+        .trust-bar {
+            background: var(--navy);
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding: 32px 24px;
+            text-align: center;
+        }
+
+        .trust-bar-inner {
+            max-width: 880px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+        }
+
+        .trust-stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .trust-stat-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .trust-stat-label {
+            font-size: 13px;
+            color: var(--gray-500);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        /* === LOGO BAR === */
+        .logo-bar {
+            background: var(--gray-100);
+            padding: 48px 24px;
+            text-align: center;
+        }
+
+        .logo-bar-header {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 32px;
+        }
+
+        .logo-bar-grid {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .logo-bar-item {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--gray-500);
+            opacity: 0.6;
+            letter-spacing: -0.01em;
+        }
+
+        /* === PROBLEM / SOLUTION === */
+        .problem-solution { padding: 96px 24px; background: var(--white); }
+
+        .ps-inner { max-width: 1100px; margin: 0 auto; }
+
+        .section-label {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 16px;
+        }
+
+        .section-title {
+            font-size: clamp(28px, 4vw, 40px);
+            font-weight: 700;
+            color: var(--text-dark);
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+        }
+
+        .section-subtitle {
+            font-size: 17px;
+            color: var(--text-muted);
+            max-width: 600px;
+            line-height: 1.7;
+            margin-bottom: 56px;
+        }
+
+        .ps-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .ps-card {
+            border-radius: 16px;
+            padding: 40px;
+            border: 1px solid var(--gray-200);
+        }
+
+        .ps-card.old { background: var(--gray-100); border-color: var(--gray-200); }
+
+        .ps-card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .ps-card-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ps-card.old .ps-card-icon { background: rgba(220, 50, 50, 0.08); }
+
+        .ps-card.new .ps-card-icon { background: rgba(201,162,39,0.12); }
+
+        .ps-card-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .ps-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+
+        .ps-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        .ps-card.old .ps-list li { color: var(--gray-700); }
+
+        .ps-card.new .ps-list li { color: var(--text-dark); }
+
+        .ps-list .icon {
+            flex-shrink: 0;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1px;
+        }
+
+        .ps-card.old .ps-list .icon { background: rgba(220,50,50,0.1); }
+
+        .ps-card.new .ps-list .icon { background: rgba(34,197,94,0.1); }
+
+        .ps-card.new .ps-list .icon svg { color: #16a34a; }
+
+        /* === HOW IT WORKS === */
+        .how-it-works {
+            padding: 96px 24px;
+            background: var(--navy);
+        }
+
+        .hiw-inner { max-width: 1100px; margin: 0 auto; text-align: center; }
+
+        .hiw-inner .section-label { color: var(--gold); }
+
+        .hiw-inner .section-title { color: var(--white); }
+
+        .hiw-inner .section-subtitle { color: var(--gray-500); margin: 0 auto 64px; }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            text-align: left;
+        }
+
+        .step-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px;
+            padding: 32px;
+            position: relative;
+        }
+
+        .step-number {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--gold);
+            background: rgba(201,162,39,0.12);
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .step-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(201,162,39,0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .step-icon svg { color: var(--gold); }
+
+        .step-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            color: var(--gray-500);
+            line-height: 1.6;
+        }
+
+        .hiw-cta {
+            margin-top: 56px;
+        }
+
+        .hiw-cta p {
+            font-size: 18px;
+            color: var(--gray-300);
+            margin-bottom: 20px;
+        }
+
+        /* === TALENT SHOWCASE === */
+        .talent-showcase {
+            padding: 96px 24px;
+            background: var(--gray-100);
+        }
+
+        .talent-inner { max-width: 1200px; margin: 0 auto; }
+
+        .talent-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .talent-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .talent-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 32px 28px;
+            border: 1px solid var(--gray-200);
+            transition: box-shadow 0.3s, transform 0.3s;
+        }
+
+        .talent-card:hover {
+            box-shadow: 0 12px 40px rgba(10,22,40,0.1);
+            transform: translateY(-4px);
+        }
+
+        .talent-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .talent-name {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .talent-former {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+        }
+
+        .talent-role {
+            font-size: 13px;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 16px;
+        }
+
+        .talent-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .talent-tag {
+            font-size: 11px;
+            font-weight: 500;
+            background: var(--gray-100);
+            color: var(--gray-700);
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+
+        .talent-stats {
+            border-top: 1px solid var(--gray-200);
+            padding-top: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .talent-stat {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+        }
+
+        .talent-stat-label { color: var(--text-muted); }
+
+        .talent-stat-value { font-weight: 600; color: var(--text-dark); }
+
+        .talent-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 40px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .talent-link:hover { color: var(--gold); }
+
+        .talent-link svg { transition: transform 0.2s; }
+
+        .talent-link:hover svg { transform: translateX(4px); }
+
+        /* === CASE STUDIES === */
+        .case-studies {
+            padding: 96px 24px;
+            background: var(--white);
+        }
+
+        .cs-inner { max-width: 1100px; margin: 0 auto; }
+
+        .cs-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .cs-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .cs-card {
+            border-radius: 16px;
+            padding: 40px;
+            background: var(--navy);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cs-card::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle at 100% 0%, rgba(201,162,39,0.1) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .cs-tag {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 16px;
+        }
+
+        .cs-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--white);
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .cs-desc {
+            font-size: 14px;
+            color: var(--gray-300);
+            line-height: 1.7;
+            margin-bottom: 28px;
+        }
+
+        .cs-metric {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 10px;
+        }
+
+        .cs-metric-value {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .cs-metric-label {
+            font-size: 13px;
+            color: var(--gray-400);
+        }
+
+        .cs-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 40px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        .cs-link:hover { color: var(--gold-light); }
+
+        /* === PRICING === */
+        .pricing {
+            padding: 96px 24px;
+            background: var(--gray-100);
+        }
+
+        .pricing-inner { max-width: 1100px; margin: 0 auto; }
+
+        .pricing-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 40px 32px;
+            border: 1px solid var(--gray-200);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 1px var(--gold), 0 20px 50px rgba(201,162,39,0.12);
+        }
+
+        .pricing-badge {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--navy);
+            background: var(--gold-pale);
+            padding: 4px 10px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 20px;
+            width: fit-content;
+        }
+
+        .pricing-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .pricing-desc {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        .pricing-fee {
+            margin-bottom: 28px;
+        }
+
+        .pricing-fee-value {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--text-dark);
+        }
+
+        .pricing-fee-label {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .pricing-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 32px;
+            flex: 1;
+        }
+
+        .pricing-features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+            color: var(--text-body);
+        }
+
+        .pricing-features li svg {
+            flex-shrink: 0;
+            color: var(--gold);
+            margin-top: 2px;
+        }
+
+        .pricing-note {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* === FOR TALENT === */
+        .for-talent {
+            padding: 96px 24px;
+            background: var(--white);
+        }
+
+        .ft-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .ft-content .section-label { margin-bottom: 16px; }
+
+        .ft-content .section-title {
+            margin-bottom: 24px;
+            font-size: clamp(28px, 3.5vw, 36px);
+        }
+
+        .ft-content .section-subtitle {
+            margin-bottom: 36px;
+        }
+
+        .ft-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 36px;
+        }
+
+        .ft-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 15px;
+            color: var(--text-dark);
+        }
+
+        .ft-list li svg {
+            flex-shrink: 0;
+            color: var(--gold);
+            margin-top: 2px;
+        }
+
+        .ft-visual {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            border-radius: 24px;
+            padding: 60px 48px;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ft-visual::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(201,162,39,0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+
+        .ft-visual-content { position: relative; }
+
+        .ft-visual-stat {
+            margin-bottom: 40px;
+        }
+
+        .ft-visual-stat:last-child { margin-bottom: 0; }
+
+        .ft-visual-value {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--gold);
+            line-height: 1;
+        }
+
+        .ft-visual-label {
+            font-size: 14px;
+            color: var(--gray-300);
+            margin-top: 8px;
+        }
+
+        /* === TESTIMONIALS === */
+        .testimonials {
+            padding: 96px 24px;
+            background: var(--gray-100);
+        }
+
+        .test-inner { max-width: 1100px; margin: 0 auto; }
+
+        .test-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .test-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .test-card {
+            background: var(--white);
+            border-radius: 16px;
+            padding: 40px;
+            border: 1px solid var(--gray-200);
+        }
+
+        .test-quote {
+            font-size: 17px;
+            color: var(--text-dark);
+            line-height: 1.7;
+            margin-bottom: 28px;
+            font-style: italic;
+        }
+
+        .test-quote::before { content: '"'; }
+
+        .test-quote::after { content: '"'; }
+
+        .test-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .test-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--navy);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .test-info-name {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .test-info-title {
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        /* === FAQ === */
+        .faq {
+            padding: 96px 24px;
+            background: var(--white);
+        }
+
+        .faq-inner { max-width: 800px; margin: 0 auto; }
+
+        .faq-header {
+            text-align: center;
+            margin-bottom: 56px;
+        }
+
+        .faq-list { display: flex; flex-direction: column; }
+
+        .faq-item {
+            border-bottom: 1px solid var(--gray-200);
+        }
+
+        .faq-item:first-child { border-top: 1px solid var(--gray-200); }
+
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 24px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+            font-family: inherit;
+        }
+
+        .faq-question:hover { color: var(--gold); }
+
+        .faq-icon {
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+
+        .faq-item.open .faq-answer { max-height: 300px; }
+
+        .faq-answer-inner {
+            padding: 0 0 24px;
+            font-size: 15px;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .faq-cta {
+            text-align: center;
+            margin-top: 48px;
+            font-size: 15px;
+            color: var(--text-muted);
+        }
+
+        .faq-cta a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .faq-cta a:hover { color: var(--gold-light); }
+
+        /* === FINAL CTA === */
+        .final-cta {
+            padding: 96px 24px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            text-align: center;
+        }
+
+        .final-cta-inner { max-width: 640px; margin: 0 auto; }
+
+        .final-cta h2 {
+            font-size: clamp(28px, 4vw, 40px);
+            font-weight: 800;
+            color: var(--white);
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .final-cta p {
+            font-size: 17px;
+            color: var(--gray-300);
+            margin-bottom: 36px;
+            line-height: 1.7;
+        }
+
+        .final-cta .btn {
+            padding: 16px 40px;
+            font-size: 16px;
+            background: var(--gold);
+            color: var(--navy);
+            font-weight: 700;
+        }
+
+        .final-cta .btn:hover { background: var(--gold-light); }
+
+        .final-cta-note {
+            margin-top: 20px;
+            font-size: 13px;
+            color: var(--gray-500);
+        }
+
+        /* === FOOTER === */
+        .footer {
+            background: var(--navy);
+            padding: 64px 24px 32px;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 48px;
+            margin-bottom: 48px;
+        }
+
+        .footer-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .footer-brand .logo { margin-bottom: 8px; }
+
+        .footer-brand p {
+            font-size: 14px;
+            color: var(--gray-500);
+            line-height: 1.6;
+        }
+
+        .footer-col-title {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 20px;
+        }
+
+        .footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+
+        .footer-links a {
+            font-size: 14px;
+            color: var(--gray-500);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .footer-links a:hover { color: var(--white); }
+
+        .footer-newsletter { display: flex; flex-direction: column; gap: 16px; }
+
+        .footer-newsletter p {
+            font-size: 14px;
+            color: var(--gray-500);
+            line-height: 1.6;
+        }
+
+        .newsletter-form { display: flex; gap: 8px; }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.06);
+            color: var(--white);
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        .newsletter-input::placeholder { color: var(--gray-500); }
+
+        .newsletter-input:focus { outline: none; border-color: var(--gold); }
+
+        .newsletter-btn {
+            padding: 12px 20px;
+            background: var(--gold);
+            color: var(--navy);
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .newsletter-btn:hover { background: var(--gold-light); }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.08);
+            padding-top: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .footer-copyright {
+            font-size: 13px;
+            color: var(--gray-500);
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 24px;
+        }
+
+        .footer-legal a {
+            font-size: 13px;
+            color: var(--gray-500);
+            text-decoration: none;
+        }
+
+        .footer-legal a:hover { color: var(--white); }
+
+        .footer-social {
+            display: flex;
+            gap: 16px;
+        }
+
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-400);
+            transition: all 0.2s;
+        }
+
+        .footer-social a:hover {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        /* === RESPONSIVE === */
+        @media (max-width: 1024px) {
+            .steps-grid { grid-template-columns: repeat(2, 1fr); }
+            .talent-grid { grid-template-columns: repeat(2, 1fr); }
+            .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+            .pricing-card:last-child { grid-column: span 2; max-width: 50%; margin: 0 auto; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav, .header-ctas { display: none; }
+            .mobile-menu-toggle { display: block; color: white; }
+
+            .hero { padding: 64px 24px 56px; }
+            .hero-ctas { flex-direction: column; align-items: center; }
+            .hero-ctas .btn { width: 100%; max-width: 320px; }
+
+            .ps-grid { grid-template-columns: 1fr; }
+            .steps-grid { grid-template-columns: 1fr; }
+            .talent-grid { grid-template-columns: 1fr; }
+            .cs-grid { grid-template-columns: 1fr; }
+            .pricing-grid { grid-template-columns: 1fr; }
+            .pricing-card:last-child { grid-column: span 1; max-width: 100%; }
+            .ft-inner { grid-template-columns: 1fr; }
+            .ft-visual { min-height: 300px; }
+            .test-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; align-items: flex-start; }
+        }
+
+        /* === ANIMATIONS === */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-in {
+            opacity: 0;
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .delay-4 { animation-delay: 0.4s; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-mark">
+                    <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 2L2 6L10 10L18 6L10 2Z" fill="#0A1628"/>
+                        <path d="M2 14L10 18L18 14" stroke="#0A1628" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Talent First</span>
+            </a>
+            <nav class="nav">
+                <a href="#how-it-works" class="nav-link">For Clients</a>
+                <a href="#talent" class="nav-link">For Talent</a>
+                <a href="#" class="nav-link">Resources</a>
+                <a href="#" class="nav-link">About</a>
+            </nav>
+            <div class="header-ctas">
+                <a href="#inquiry" class="btn btn-outline">Client Inquiry</a>
+                <a href="#apply" class="btn btn-filled">Join Talent</a>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <h1 class="animate-in">On-Demand Executive Caliber.<br><span class="gold">Without the Fixed Overhead.</span></h1>
+            <p class="hero-sub animate-in delay-1">Talent First connects enterprises with pre-qualified, C-suite-caliber independent operators — on your timeline, your terms, your budget.</p>
+            <div class="hero-ctas animate-in delay-2">
+                <a href="#inquiry" class="btn btn-filled">Find Executive Talent</a>
+                <a href="#apply" class="btn btn-outline">Apply as Talent</a>
+            </div>
+            <p class="hero-note animate-in delay-3">
+                <span><span class="dot"></span>Minimum engagement: $15K</span>
+                <span><span class="dot"></span>Clients pre-qualified</span>
+                <span><span class="dot"></span>5-day shortlist SLA</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="trust-bar-inner">
+            <div class="trust-stat">
+                <span class="trust-stat-value">500+</span>
+                <span class="trust-stat-label">Vetted Executives</span>
+            </div>
+            <div class="trust-stat">
+                <span class="trust-stat-value">80+</span>
+                <span class="trust-stat-label">Enterprise Clients</span>
+            </div>
+            <div class="trust-stat">
+                <span class="trust-stat-value">$50M+</span>
+                <span class="trust-stat-label">In Placed Engagements</span>
+            </div>
+            <div class="trust-stat">
+                <span class="trust-stat-value">92%</span>
+                <span class="trust-stat-label">Engagement Completion</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOGO BAR -->
+    <section class="logo-bar">
+        <p class="logo-bar-header">Trusted by forward-thinking enterprises</p>
+        <div class="logo-bar-grid">
+            <span class="logo-bar-item">Notion</span>
+            <span class="logo-bar-item">Stripe</span>
+            <span class="logo-bar-item">Shopify</span>
+            <span class="logo-bar-item">HubSpot</span>
+            <span class="logo-bar-item">Figma</span>
+            <span class="logo-bar-item">Linear</span>
+        </div>
+    </section>
+
+    <!-- PROBLEM / SOLUTION -->
+    <section class="problem-solution">
+        <div class="ps-inner">
+            <p class="section-label">The Problem → The Solution</p>
+            <h2 class="section-title">The Old Way vs. The Talent First Way</h2>
+            <p class="section-subtitle">We built Talent First because the traditional approach to executive staffing is broken. Here's the difference.</p>
+            <div class="ps-grid">
+                <div class="ps-card old">
+                    <div class="ps-card-header">
+                        <div class="ps-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#dc3232" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M15 9l-6 6M9 9l6 6"/>
+                            </svg>
+                        </div>
+                        <h3 class="ps-card-title">The Old Way</h3>
+                    </div>
+                    <ul class="ps-list">
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="#dc3232"><path d="M10 2L4 8L2 6" stroke="#dc3232" stroke-width="2" fill="none"/></svg></span> Agencies charge 20-30% on your budget</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="#dc3232"><path d="M10 2L4 8L2 6" stroke="#dc3232" stroke-width="2" fill="none"/></svg></span> 90-day search timelines for critical projects</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="#dc3232"><path d="M10 2L4 8L2 6" stroke="#dc3232" stroke-width="2" fill="none"/></svg></span> Freelance marketplaces = commodity quality</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="#dc3232"><path d="M10 2L4 8L2 6" stroke="#dc3232" stroke-width="2" fill="none"/></svg></span> You vet talent on faith, not evidence</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="#dc3232"><path d="M10 2L4 8L2 6" stroke="#dc3232" stroke-width="2" fill="none"/></svg></span> Payment protection? Hope and pray.</li>
+                    </ul>
+                </div>
+                <div class="ps-card new">
+                    <div class="ps-card-header">
+                        <div class="ps-card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c9a227" stroke-width="2">
+                                <path d="M20 6L9 17l-5-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="ps-card-title">The Talent First Way</h3>
+                    </div>
+                    <ul class="ps-list">
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#16a34a" stroke-width="2"/></svg></span> 15% flat fee on engagement value</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#16a34a" stroke-width="2"/></svg></span> 5-day shortlist SLA on executive search</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#16a34a" stroke-width="2"/></svg></span> Curated network — 10+ years, C-suite caliber</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#16a34a" stroke-width="2"/></svg></span> Verified outcomes, not self-reported claims</li>
+                        <li><span class="icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#16a34a" stroke-width="2"/></svg></span> Milestone-based escrow payments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="hiw-inner">
+            <p class="section-label">How It Works</p>
+            <h2 class="section-title">Four Steps to Executive-Caliber Talent</h2>
+            <p class="section-subtitle">From brief to engagement start in days, not months.</p>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Submit Your Project</h3>
+                    <p class="step-desc">Brief intake form. We verify budget, scope, and qualification fit within 24 hours.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Receive Candidate Shortlist</h3>
+                    <p class="step-desc">AI matching + human verification surfaces top 3-5 candidates within 5 business days.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Select & Engage</h3>
+                    <p class="step-desc">Choose your match. Sign MSA. Fund escrow. Start working within days, not weeks.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <path d="M22 4L12 14.01l-3-3"/>
+                        </svg>
+                    </div>
+                    <h3 class="step-title">Achieve Outcomes</h3>
+                    <p class="step-desc">Milestone-based payments protect both sides. Success fee aligns incentives.</p>
+                </div>
+            </div>
+            <div class="hiw-cta">
+                <p>Ready to staff your critical project?</p>
+                <a href="#inquiry" class="btn btn-filled">Submit Inquiry</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- TALENT SHOWCASE -->
+    <section class="talent-showcase" id="talent">
+        <div class="talent-inner">
+            <div class="talent-header">
+                <p class="section-label">Talent Network</p>
+                <h2 class="section-title">Elite Operators. Verified Outcomes.</h2>
+                <p class="section-subtitle">Every talent in our network has been pre-qualified against C-suite standards. 70% of applicants don't make the cut.</p>
+            </div>
+            <div class="talent-grid">
+                <div class="talent-card">
+                    <div class="talent-avatar">MR</div>
+                    <div class="talent-name">Marcus Reynolds</div>
+                    <p class="talent-former">Former CFO, Series D SaaS</p>
+                    <p class="talent-role">Finance & CFO</p>
+                    <div class="talent-tags">
+                        <span class="talent-tag">M&A Due Diligence</span>
+                        <span class="talent-tag">FP&A</span>
+                        <span class="talent-tag">IPO Prep</span>
+                    </div>
+                    <div class="talent-stats">
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Experience</span>
+                            <span class="talent-stat-value">20 years</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Engagements</span>
+                            <span class="talent-stat-value">12 completed</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Placed</span>
+                            <span class="talent-stat-value">$2.4M</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="talent-card">
+                    <div class="talent-avatar">SK</div>
+                    <div class="talent-name">Sarah Kim</div>
+                    <p class="talent-former">Former CTO, Enterprise SaaS</p>
+                    <p class="talent-role">Technology & CTO</p>
+                    <div class="talent-tags">
+                        <span class="talent-tag">Architecture</span>
+                        <span class="talent-tag">Scaling</span>
+                        <span class="talent-tag">Security</span>
+                    </div>
+                    <div class="talent-stats">
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Experience</span>
+                            <span class="talent-stat-value">18 years</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Engagements</span>
+                            <span class="talent-stat-value">8 completed</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Placed</span>
+                            <span class="talent-stat-value">$1.8M</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="talent-card">
+                    <div class="talent-avatar">JL</div>
+                    <div class="talent-name">James Liu</div>
+                    <p class="talent-former">Former SVP M&A, Fortune 500</p>
+                    <p class="talent-role">M&A Advisory</p>
+                    <div class="talent-tags">
+                        <span class="talent-tag">Due Diligence</span>
+                        <span class="talent-tag">Integration</span>
+                        <span class="talent-tag">Deal Structuring</span>
+                    </div>
+                    <div class="talent-stats">
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Experience</span>
+                            <span class="talent-stat-value">22 years</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Engagements</span>
+                            <span class="talent-stat-value">15 completed</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Placed</span>
+                            <span class="talent-stat-value">$4.1M</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="talent-card">
+                    <div class="talent-avatar">AP</div>
+                    <div class="talent-name">Amanda Park</div>
+                    <p class="talent-former">Former COO, PE Portfolio</p>
+                    <p class="talent-role">Operations & COO</p>
+                    <div class="talent-tags">
+                        <span class="talent-tag">Scale-up</span>
+                        <span class="talent-tag">Process</span>
+                        <span class="talent-tag">Supply Chain</span>
+                    </div>
+                    <div class="talent-stats">
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Experience</span>
+                            <span class="talent-stat-value">15 years</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Engagements</span>
+                            <span class="talent-stat-value">6 completed</span>
+                        </div>
+                        <div class="talent-stat">
+                            <span class="talent-stat-label">Placed</span>
+                            <span class="talent-stat-value">$900K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center;">
+                <a href="#" class="talent-link">View Full Talent Network
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 8h10M9 4l4 4-4 4"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="case-studies">
+        <div class="cs-inner">
+            <div class="cs-header">
+                <p class="section-label">Case Studies</p>
+                <h2 class="section-title">Outcomes That Speak</h2>
+                <p class="section-subtitle">Real engagements. Verified results. Here's what happens when enterprises meet elite talent.</p>
+            </div>
+            <div class="cs-grid">
+                <div class="cs-card">
+                    <p class="cs-tag">Executive Search</p>
+                    <h3 class="cs-title">From 8-Week Agency Wait to 5-Day Executive Shortlist</h3>
+                    <p class="cs-desc">A Series B SaaS company had lost their CTO unexpectedly, six weeks from a critical board deadline for their Series B. Traditional agencies quoted 90 days. Talent First delivered a pre-qualified shortlist in 5 business days.</p>
+                    <div class="cs-metric">
+                        <span class="cs-metric-value">8 days</span>
+                        <span class="cs-metric-label">from qualification to executive start date. Board deadline met.</span>
+                    </div>
+                    <a href="#" class="cs-link">Read full case study
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 8h10M9 4l4 4-4 4"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="cs-card">
+                    <p class="cs-tag">Strategic Project</p>
+                    <h3 class="cs-title">C-Suite Onboarding at Half the Cost of FTE</h3>
+                    <p class="cs-desc">A PE-backed healthcare company needed a CFO to lead their acquisition pipeline for 18 months. Full-time recruiting would have cost $400K+ in salary, equity, and signing bonus. They engaged a pre-qualified CFO through Talent First instead.</p>
+                    <div class="cs-metric">
+                        <span class="cs-metric-value">$180K</span>
+                        <span class="cs-metric-label">saved vs. FTE equivalent over 18-month engagement</span>
+                    </div>
+                    <a href="#" class="cs-link">Read full case study
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 8h10M9 4l4 4-4 4"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-inner">
+            <div class="pricing-header">
+                <p class="section-label">Pricing</p>
+                <h2 class="section-title">Transparent Terms. No Hidden Fees.</h2>
+                <p class="section-subtitle">We earn on client success fees — not talent extraction. Our pricing is visible from the first conversation.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <p class="pricing-badge">Most Popular</p>
+                    <h3 class="pricing-name">Executive Search</h3>
+                    <p class="pricing-desc">C-suite placement for critical leadership needs. 5-day shortlist SLA.</p>
+                    <div class="pricing-fee">
+                        <span class="pricing-fee-value">15%</span>
+                        <span class="pricing-fee-label">of engagement value</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> 5-day shortlist SLA</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Up to 3 candidate presentations</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Reference verification</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> MSA template & negotiation support</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> 90-day engagement support</li>
+                    </ul>
+                    <a href="#inquiry" class="btn btn-outline" style="width: 100%; text-align: center;">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="pricing-name">Strategic Project</h3>
+                    <p class="pricing-desc">Defined deliverables with measurable outcomes. Fixed scope with change orders.</p>
+                    <div class="pricing-fee">
+                        <span class="pricing-fee-value">12% + 10%</span>
+                        <span class="pricing-fee-label">fixed fee + success fee at milestones</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> 7-day proposal shortlist</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Up to 5 candidate proposals</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Scoped SOW template</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Milestone payment facilitation</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Document repository</li>
+                    </ul>
+                    <a href="#inquiry" class="btn btn-outline" style="width: 100%; text-align: center;">Get Started</a>
+                </div>
+                <div class="pricing-card">
+                    <h3 class="pricing-name">Advisory Retainer</h3>
+                    <p class="pricing-desc">6-12 months of dedicated strategic advisor access. Ongoing leadership judgment.</p>
+                    <div class="pricing-fee">
+                        <span class="pricing-fee-value">10%</span>
+                        <span class="pricing-fee-label">of monthly retainer</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> 10-day advisor introduction</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> 10 hours minimum/month</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Quarterly strategic assessment</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Priority advisor access</li>
+                        <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg> Continuity across projects</li>
+                    </ul>
+                    <a href="#inquiry" class="btn btn-outline" style="width: 100%; text-align: center;">Get Started</a>
+                </div>
+            </div>
+            <p class="pricing-note">Minimum engagement: $15K for Executive Search. Talent keeps 100% of their rate.</p>
+        </div>
+    </section>
+
+    <!-- FOR TALENT -->
+    <section class="for-talent" id="apply">
+        <div class="ft-inner">
+            <div class="ft-content">
+                <p class="section-label">For Talent</p>
+                <h2 class="section-title">You Didn't Climb the Ladder to Compete on Price</h2>
+                <p class="section-subtitle">Talent First is built for operators who have earned their executive track record — and refuse to be treated as interchangeable resources.</p>
+                <ul class="ft-list">
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg>
+                        <span><strong>Set your own rates</strong> — we enforce them</span>
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg>
+                        <span><strong>Choose engagements</strong> that match your expertise</span>
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg>
+                        <span><strong>Milestone escrow</strong> eliminates payment risk</span>
+                    </li>
+                    <li>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13.5 4.5L6 12L2.5 8.5" stroke="#c9a227" stroke-width="2"/></svg>
+                        <span><strong>92% engagement completion</strong> rate (talent-initiated)</span>
+                    </li>
+                </ul>
+                <a href="#" class="btn btn-filled">View Qualification Criteria</a>
+            </div>
+            <div class="ft-visual">
+                <div class="ft-visual-content">
+                    <div class="ft-visual-stat">
+                        <div class="ft-visual-value">30%</div>
+                        <div class="ft-visual-label">of applicants qualify for our network</div>
+                    </div>
+                    <div class="ft-visual-stat">
+                        <div class="ft-visual-value">$225/hr</div>
+                        <div class="ft-visual-label">median rate for qualified talent</div>
+                    </div>
+                    <div class="ft-visual-stat">
+                        <div class="ft-visual-value">15+ yrs</div>
+                        <div class="ft-visual-label">average domain expertise</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="test-inner">
+            <div class="test-header">
+                <p class="section-label">Testimonials</p>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="test-grid">
+                <div class="test-card">
+                    <p class="test-quote">Talent First placed an interim CTO within 8 days of our qualification. We were 6 weeks from a board deadline and had lost our technology leader unexpectedly. The executive they presented had done two prior CEO-in-a-box engagements — and delivered our platform migration on schedule. Our Series B closed on time.</p>
+                    <div class="test-author">
+                        <div class="test-avatar">VP</div>
+                        <div class="test-info">
+                            <div class="test-info-name">David Chen</div>
+                            <div class="test-info-title">VP of Operations, Series B SaaS Company</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="test-card">
+                    <p class="test-quote">After 18 years in corporate M&A, I tried Talent First to supplement advisory income. My first engagement was a $180K due diligence project — 6 weeks of work, paid on schedule through milestone escrow. I've since turned down three full-time offers because my Talent First pipeline keeps me at my rate. The clients are qualified. The work is real. The payment is never late.</p>
+                    <div class="test-author">
+                        <div class="test-avatar">JL</div>
+                        <div class="test-info">
+                            <div class="test-info-name">James Liu</div>
+                            <div class="test-info-title">Former SVP M&A, Fortune 500</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="faq-inner">
+            <div class="faq-header">
+                <p class="section-label">FAQ</p>
+                <h2 class="section-title">Common Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What's the minimum budget to engage Talent First?
+                        <span class="faq-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 4v10M4 9h10"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Our minimum engagement is $15K for executive search and $25K for strategic projects. This floor ensures we can properly vet both clients and talent for quality fit.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How do you verify talent quality?
+                        <span class="faq-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 4v10M4 9h10"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Every talent undergoes 3-step verification: domain expertise assessment, client reference calls, and strategic interview. We verify actual outcomes, not self-reported testimonials.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        What if the talent doesn't meet our expectations?
+                        <span class="faq-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 4v10M4 9h10"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Our revision policy covers up to 3 candidate presentations for executive search. For project engagements, milestone-based payments allow early termination if deliverables aren't meeting agreed terms.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How do payments work?
+                        <span class="faq-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 4v10M4 9h10"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Clients fund an escrow account at engagement start. Funds release to talent upon your milestone sign-off. Disputes go to arbitration with documented evidence — no chargebacks, no risk.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        I'm not sure which tier fits my project.
+                        <span class="faq-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 4v10M4 9h10"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Start with a 15-minute consultation — no commitment required. We'll help you scope the right engagement structure.</div>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        How long does it take to get matched?
+                        <span class="faq-icon">
+                            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 4v10M4 9h10"/>
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">For executive search, we deliver a shortlist within 5 business days of qualification. Strategic projects get proposal shortlists in 7 days. Advisory retainers are introduced within 10 business days.</div>
+                    </div>
+                </div>
+            </div>
+            <p class="faq-cta">Still have questions? <a href="#">Chat with us</a> or <a href="#">book a call</a></p>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta" id="inquiry">
+        <div class="final-cta-inner">
+            <h2>Ready to Staff Your Next Critical Project?</h2>
+            <p>Book a 15-minute consultation. No commitment. Just a conversation about your needs and whether we're the right fit.</p>
+            <a href="#" class="btn">Book Your Consultation</a>
+            <p class="final-cta-note">Typically respond within 2 business hours.</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-mark">
+                            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M10 2L2 6L10 10L18 6L10 2Z" fill="#0A1628"/>
+                                <path d="M2 14L10 18L18 14" stroke="#0A1628" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Talent First</span>
+                    </a>
+                    <p>The operating system for contingency executive talent. Pre-qualified C-suite operators. Transparent pricing. Outcome-aligned engagements.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">For Clients</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Qualification Criteria</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Submit Inquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">For Talent</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Why Talent First</a></li>
+                        <li><a href="#">Qualification Criteria</a></li>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Apply Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-col-title">Resources</h4>
+                    <div class="footer-newsletter">
+                        <p>Get market insights and case studies delivered to your inbox.</p>
+                        <form class="newsletter-form" onsubmit="return false;">
+                            <input type="email" class="newsletter-input" placeholder="Enter your email" aria-label="Email address">
+                            <button type="submit" class="newsletter-btn">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Talent First. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Cookies</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                const isOpen = item.classList.contains('open');
+                
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+                
+                if (!isOpen) {
+                    item.classList.add('open');
+                }
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animationPlayState = 'running';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-in').forEach(el => {
+            el.style.animationPlayState = 'paused';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
